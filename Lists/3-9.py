@@ -1,0 +1,17 @@
+places=['Greece','Usa','France','Italy','Sweden']
+print("-------------")
+print(places)
+print(sorted(places))
+print(places)
+print(sorted(places,reverse=True))
+print(places)
+print("-------------")
+places.reverse()
+print(places)
+places.reverse
+print(places)
+print("-------------")
+places.sort()
+print(places)
+places.sort(reverse=True)
+print(places)
