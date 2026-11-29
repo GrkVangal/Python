@@ -1,0 +1,46 @@
+[
+    {
+        "expression": "20+10",
+        "result": "30"
+    },
+    {
+        "expression": "30/6",
+        "result": "5.0"
+    },
+    {
+        "expression": "1655/5",
+        "result": "331.0"
+    },
+    {
+        "expression": "331.0-1",
+        "result": "330.0"
+    },
+    {
+        "expression": "330.0/6",
+        "result": "55.0"
+    },
+    {
+        "expression": "55.0*6",
+        "result": "330.0"
+    },
+    {
+        "expression": "330.0*6",
+        "result": "1980.0"
+    },
+    {
+        "expression": "1980.0/4",
+        "result": "495.0"
+    },
+    {
+        "expression": "495.0+365",
+        "result": "860.0"
+    },
+    {
+        "expression": "860.0/9",
+        "result": "95.55555555555556"
+    },
+    {
+        "expression": "95.55555555555556-5.5",
+        "result": "90.05555555555556"
+    }
+]
