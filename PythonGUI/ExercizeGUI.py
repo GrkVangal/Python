@@ -90,6 +90,3 @@ window.mainloop()
 
 
 
-
-lbl.pack(pady=30)
-root.mainloop()
